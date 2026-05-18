@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="javascript Arrays">
+    <title>Javascript One Dimensional Array</title>
+    <!--filename:SW1_ArrayExample_surname.html-->
+    <style>
+        /*styling for the webpage*/
+        body{
+            font-family: Arial, san-serif;
+            margin:20px;
+        }
+
+        h2{
+            color:#333;
+        }
+
+        input{
+            padding:8px;
+            width:200px;
+        }
+
+        button{
+            padding: 8px 12px;
+            margin:5px;
+            cursor:pointer;
+        }
+      
+ul{
+    margin-top:15px;
+    padding:0px;
+}
+
+li{
+    list-style:none;
+    background-color:#f0f0f0;
+    margin:5px 0px;
+    padding:10px;
+    border-radius:5px;
+}
+</style>
+</head>
+
+<body>
+<h2>Javascript Array Example</h2>
+
+<input type="text" id="itemInput" placeholder="Enter an item"/>
+<!-- type into the textbox for the item to add -->
+
+<button onclick="addItem()">Add Item</button> <!-- click button to add item -->
+<button onclick="removeItem()">Remove Item</button> <!-- click button to remove item -->
+
+<ul id="itemList"></ul>
+
+<!-- Javascript for adding or removing of list items -->
+<script>
+let fruits = ["apple","melon","watermelon"]; // declare the array fruits with initial elements
+
+
+        function displayItems(){ //function for displaying the list items
+            let list = document.getElementById("itemList"); //to get the tag/element with itemList id --> ul
+            list.innerHTML = ""; //set innerHTML of list to blank
+
+            for(let index=0; index<fruits.length; index++){ //to dynamically create a li and add it to the unordered list
+                let li = document.createElement("li");
+                li.textContent = fruits[index]; //assign every li the fruits array element
+                list.appendChild(li);
+            }
+        }
+
+         displayItems(); //displays all the items
+         
+function displayItems(){ // function for displaying the list items
+    let list = document.getElementById("itemList"); // to get the tags element with id = ul
+    list.innerHTML = ""; // set innerHTML of list to blank
+
+    for (let i = 0; i < fruits.length; i++){ // for dynamic array elements and add li to the unordered list
+        let li = document.createElement("li");
+        li.textContent = fruits[i]; // assign every li the fruits array element
+        list.appendChild(li);
+    }
+}
+
+displayItems();
+
+function addItem(){
+    let input = document.getElementById("itemInput").value; // get the inputted value from the input text
+
+    if (input !== ""){ // if the input is not null or blank
+        fruits.push(input); // add the input to the array
+        console.log(fruits);
+        document.getElementById("itemInput").value = ""; // reset input text to blank
+        displayItems();
+    }
+    // end of if
+}
+
+function removeItem(){
+    fruits.pop(); // remove the last element from the fruits array
+    displayItems(); // display as list items the array elements
+}
+
+// display as list items the array elements
+</script>
+</body>
+</html>

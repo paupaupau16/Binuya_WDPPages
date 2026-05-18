@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--Student Name: BINUYA, Paulo Gabriel L.-->
+<!--filename:LabAct6_Binuya.html-->
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>To-Do List with DOM, Conditional, Looping, and CSS</title>
+<style>
+/* Basic Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: rgb(236, 236, 236);
+     font-family: 'Gill Sans', 'Gill Sans MT', 'Trebuchet MS', sans-serif;
+}
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+li {
+    padding: 10px;
+    margin: 5px;
+    background-color: #fcfcfc;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+}
+li.completed {
+    text-decoration: line-through;
+    color: rgb(248, 199, 144);
+}
+li button {
+    margin-left: auto;
+    padding: 5px 10px;
+    background-color: #f79e4b;
+    color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Gill Sans', 'Gill Sans MT', 'Trebuchet MS', sans-serif;
+}
+li button:hover {
+    background-color: #4989ff;
+}
+button {
+    font-family: 'Gill Sans', 'Gill Sans MT', 'Trebuchet MS', sans-serif;
+    margin-left: auto;
+    padding: 10px 15px;
+    background-color: #f79e4b;
+    color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 5px;
+}
+</style>
+</head>
+<body>
+<h2>To-Do List</h2>
+<ul id="todolist"></ul>
+<button id="addTaskBtn">Add New Task</button>
+<script src="LA6_Binuya.js"></script>
+</body>
+</html>
